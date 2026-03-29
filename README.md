@@ -1,7 +1,5 @@
 ## TL;DR
-git clone https://github.com/AliceNewsum/outlook-config-backup.git
-cd outlook-config-backup
-./install.sh
+git clone https://github.com/AliceNewsum/outlook-config-backup.git && cd outlook-config-backup && ./install.sh
 
 # Mail Backup Tool
 
